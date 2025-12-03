@@ -1,0 +1,28 @@
+# Executables and object files
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.a
+*.obj
+bin/
+dist/
+
+
+# Dependencies and Go related
+*.[Dd]ebug
+*.[Tt]est
+*build-*
+
+# IDE and Editor files
+.vscode/
+
+# Operating System files
+Thumbs.db
+
+# Environment Variables and Sensitive Files
+.env
+.env.development
+.env.production
+config.yaml
