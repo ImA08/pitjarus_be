@@ -19,7 +19,7 @@ Its purpose is to provide API endpoints for generating **Area Chart** and **Bran
 ---
 
 ##  Environment Variables
-File: `.env`s
+File: `.env`
 
 
 DB_HOST=DB_HOST
@@ -35,8 +35,9 @@ SERVER_PORT=PORT
 ##  Install & Run
 
 ### Install dependencies
-```sh
+```go
 go mod tidy
+```
 
 go run main.go
 
